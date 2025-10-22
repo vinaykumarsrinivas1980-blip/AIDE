@@ -1,0 +1,51 @@
+food_id,name,category,meal_type,diet,allergens,calories,protein,carbs,fat,fiber,vitamin_c,iron,calcium
+1,Roti (Whole Wheat),grain,lunch|dinner,veg,gluten,120,4,22,2,3,0,1,10
+2,Boiled Rice (White),grain,lunch|dinner,veg,,130,2,28,0,0,0,0,5
+3,Brown Rice,grain,lunch|dinner,veg,,150,3,32,1,2,0,0,7
+4,Moong Dal (Cooked),legume,lunch|dinner,veg,,120,9,20,1,3,0,2,25
+5,Chana (Chickpeas, Cooked),legume,lunch|dinner,veg,,180,10,30,3,8,0,3,45
+6,Rajma (Kidney Beans, Cooked),legume,lunch|dinner,veg,,200,12,34,1,7,0,4,50
+7,Paneer (Low-Fat),dairy,lunch|dinner,veg,dairy,200,18,6,12,0,0,0,400
+8,Tofu,protein,lunch|dinner,vegan,soy,110,12,3,6,1,0,2,200
+9,Chicken Breast (Curry, Lean),protein,lunch|dinner,non-veg,,220,30,6,8,0,0,1,20
+10,Fish Curry (Lean),protein,lunch|dinner,non-veg,,190,22,4,8,0,0,1,30
+11,Idli (2 pcs),breakfast,breakfast,veg,,150,6,30,1,2,0,1,20
+12,Dosa (Plain),breakfast,breakfast|dinner,veg,,180,5,30,5,2,0,1,15
+13,Upma,breakfast,breakfast,veg,gluten,200,6,32,6,3,0,1,20
+14,Poha,breakfast,breakfast,veg,,180,5,30,5,2,0,1,10
+15,Sambar,veg,breakfast|lunch|dinner,veg,,100,5,15,2,3,15,2,40
+16,Curd (Dahi, Low-fat),dairy,breakfast|lunch|dinner,veg,dairy,90,6,6,3,0,0,0,200
+17,Buttermilk (Chaas),dairy,breakfast|lunch|dinner,veg,dairy,60,3,7,2,0,2,0,120
+18,Vegetable Salad (Mixed),veg,lunch|dinner,veg,,80,3,12,2,4,30,1,40
+19,Sprouts (Moong),legume,breakfast|snack,veg,,100,8,18,1,4,9,2,30
+20,Khichdi (Moong + Rice),grain,lunch|dinner,veg,,220,9,38,3,4,0,2,30
+21,Besan Chilla (2 pcs),breakfast,breakfast|snack,veg,,220,12,24,8,4,0,2,40
+22,Millet Roti (Jowar),grain,lunch|dinner,veg,gluten-free,110,3,22,1,3,0,1,10
+23,Bajra Roti,grain,lunch|dinner,veg,gluten-free,120,4,24,2,4,0,2,12
+24,Ragi (Finger Millet) Porridge,grain,breakfast,veg,gluten-free,200,6,38,2,4,0,2,200
+25,Oats Porridge,grain,breakfast,veg,gluten,180,6,30,5,4,0,2,150
+26,Almonds (10 pcs),nuts,snack,veg,nuts,70,3,2,6,2,0,0,40
+27,Peanuts (Roasted, 30g),nuts,snack,veg,nuts,170,7,6,14,2,0,1,40
+28,Cashews (15g),nuts,snack,veg,nuts,90,3,5,7,0,0,1,10
+29,Banana,fruit,breakfast|snack,veg,,100,1,23,0,3,10,0,5
+30,Apple,fruit,breakfast|snack,veg,,95,0,25,0,4,8,0,10
+31,Orange,fruit,breakfast|snack,veg,,62,1,15,0,3,70,0,5
+32,Papaya,fruit,breakfast|snack,veg,,60,1,15,0,3,90,0,20
+33,Spinach (Palak, cooked),veg,lunch|dinner,veg,,40,3,5,1,3,20,2,60
+34,Cauliflower (Gobi, cooked),veg,lunch|dinner,veg,,50,3,10,0,3,40,1,20
+35,Green Beans (cooked),veg,lunch|dinner,veg,,60,2,10,0,4,12,1,25
+36,Okra (Bhindi, cooked),veg,lunch|dinner,veg,,80,3,12,3,4,20,1,40
+37,Chicken Tikka (Grilled),protein,lunch|dinner,non-veg,,220,30,4,9,0,0,1,20
+38,Paneer Bhurji (low-oil),dairy,lunch|dinner,veg,dairy,250,18,8,15,1,0,1,400
+39,Chole (Chickpea curry, low-oil),legume,lunch|dinner,veg,,250,10,30,8,8,0,3,50
+40,Raita (Cucumber),dairy,lunch|dinner,veg,dairy,80,4,6,3,0,2,0,150
+41,Masala Oats,grain,breakfast,veg,gluten,210,8,34,5,5,0,2,150
+42,Masoor Dal (Cooked),legume,lunch|dinner,veg,,120,9,20,1,4,0,3,25
+43,Egg Bhurji,protein,breakfast|dinner,non-veg,egg,200,14,4,14,0,0,2,60
+44,Eggs (2 boiled),protein,breakfast,non-veg,egg,140,12,2,9,0,0,1,50
+45,Greek Yogurt (Unsweetened),dairy,breakfast|snack,veg,dairy,100,10,6,0,0,0,0,110
+46,Whole Wheat Bread (2 slices),grain,breakfast,veg,gluten,140,6,28,2,4,0,1,60
+47,Peanut Chutney,nuts,breakfast|dinner,veg,nuts,120,5,6,9,2,0,1,20
+48,Coconut Chutney,veg,breakfast|dinner,veg,,100,2,4,8,2,1,1,20
+49,Vegetable Pulao (low-oil),grain,lunch|dinner,veg,,250,6,45,5,4,5,2,30
+50,Lemon Rice (low-oil),grain,lunch|dinner,veg,,240,5,45,5,3,15,1,20
